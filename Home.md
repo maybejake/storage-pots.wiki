@@ -14,5 +14,7 @@ Pots also have a visual indicator on the front of them to show approximately how
 Want to know how much is inside a pot exactly? That's where the Whispering Sherd comes in handy! Shift-right clicking on a pot will have the sherd whisper the contents of the pot to you in the chat window
 
 ### Recipe
+NOTE: This recipe is shapeless and can use ANY sherd
+
 ![IV0RFoVBf8](https://github.com/user-attachments/assets/052c1221-62f9-4a15-b66f-dfe914cebd6c)
 
