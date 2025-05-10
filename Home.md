@@ -1,0 +1,17 @@
+Storage Pots adds a method of storing large quantities of a single item type, akin to the old Jabba mod, or the more recent Storage Drawers!
+
+### Recipe
+![javaw_LLAxElX2Ok](https://github.com/user-attachments/assets/d5a22190-fb7d-4c83-9230-566c5f97c064)
+
+---
+Storage pots can contain 16384 items (256 stacks), and will keep their inventory when broken! Items can be added via right click, or by throwing them onto the top of the pot!
+
+Pots have a visual indicator on the front of them to show approximately how much they're holding.
+![javaw_x0Y0GOopfG](https://github.com/user-attachments/assets/707808c9-e2ac-4e1a-95e7-21c6aece515b)
+
+---
+Want to know how much is inside a pot exactly? That's where the Whispering Sherd comes in handy! Shift-right clicking on a pot will have the sherd whisper the contents of the pot to you in the chat window
+
+### Recipe
+![IV0RFoVBf8](https://github.com/user-attachments/assets/052c1221-62f9-4a15-b66f-dfe914cebd6c)
+
