@@ -4,9 +4,10 @@ Storage Pots adds a method of storing large quantities of a single item type, ak
 ![javaw_LLAxElX2Ok](https://github.com/user-attachments/assets/d5a22190-fb7d-4c83-9230-566c5f97c064)
 
 ---
-Storage pots can contain 16384 items (256 stacks), and will keep their inventory when broken! Items can be added via right click, or by throwing them onto the top of the pot!
+Storage pots can contain 16384 items (256 stacks), and will keep their inventory when broken! Items can be added via right click, or by throwing them onto the top of the pot! Items can be removed from the pot by right clicking with an empty hand. Shift-right clicking will remove a stack. Items can also be inserted and removed via hoppers.
 
-Pots have a visual indicator on the front of them to show approximately how much they're holding.
+Pots also have a visual indicator on the front of them to show approximately how much they're holding:
+
 ![javaw_x0Y0GOopfG](https://github.com/user-attachments/assets/707808c9-e2ac-4e1a-95e7-21c6aece515b)
 
 ---
