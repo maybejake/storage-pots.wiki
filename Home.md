@@ -1,4 +1,4 @@
-Storage Pots adds a method of storing large quantities of a single item type, akin to the old Jabba mod, or the more recent Storage Drawers!
+Storage Pots adds a method of storing large quantities of a single item type, akin to the old Jabba mod, or the more recent Storage Drawers! They are designed to operate like normal minecraft inventories, and work perfectly with comparators and hoppers as a result!
 
 ### Recipe
 ![javaw_LLAxElX2Ok](https://github.com/user-attachments/assets/d5a22190-fb7d-4c83-9230-566c5f97c064)
