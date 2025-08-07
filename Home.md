@@ -18,3 +18,5 @@ NOTE: This recipe is shapeless and can use ANY sherd
 
 ![IV0RFoVBf8](https://github.com/user-attachments/assets/052c1221-62f9-4a15-b66f-dfe914cebd6c)
 
+### Blacklisting Items
+Version 2.3.5 added an `ignore` item tag, any item added to this tag will not be able to be inserted into any storage pot. This tag can be found inside the pack zip, under `data/storagepots/tags/item/ignore.json`. See the [minecraft wiki](https://minecraft.wiki/w/Item_tag_(Java_Edition)) for more information about item tags.
